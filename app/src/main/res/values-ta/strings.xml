@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">பல மொழி செயலி</string>
+    <string name="language_script_symbol">த</string>
+    <string name="language_display_name">தமிழ்</string>
+
+    <string name="greeting_morning">காலை வணக்கம்!</string>
+    <string name="greeting_afternoon">மதிய வணக்கம்!</string>
+    <string name="greeting_evening">மாலை வணக்கம்!</string>
+    <string name="greeting_night">இனிய இரவு!</string>
+    <string name="greeting_subtitle">உங்கள் சாதனத்தின் மொழியைப் பொறுத்து உரை, வாழ்த்துகள், தேதி, எண்கள், நாணயம் மற்றும் வண்ணங்களை இந்தச் செயலி தானாகவே மாற்றுகிறது.</string>
+
+    <string name="cd_switch_to_light">ஒளி தீமுக்கு மாற்றவும்</string>
+    <string name="cd_switch_to_dark">இருண்ட தீமுக்கு மாற்றவும்</string>
+
+    <string name="section_dynamic_greeting">தனிப்பட்ட வாழ்த்து</string>
+    <string name="input_name_hint">உங்கள் பெயரை உள்ளிடவும்</string>
+    <string name="input_name_helper">ஆங்கிலம் அல்லது தமிழில் தட்டச்சு செய்தால் தமிழில் மாறும்</string>
+    <string name="default_user_name">நண்பரே</string>
+    <string name="formatted_greeting">வணக்கம், %1$s! செயலிக்கு வரவேற்கிறோம்.</string>
+    <string name="btn_listen">கேட்கவும்</string>
+    <string name="btn_share">பகிர்</string>
+    <string name="share_chooser_title">வாழ்த்தைப் பகிரவும்</string>
+    <string name="msg_tts_unavailable">இந்தச் சாதனத்தில் இந்த மொழிக்குக் குரல் வாசிப்பு கிடைக்கவில்லை.</string>
+    <string name="msg_tts_error">குரல் வாசிப்பைத் தொடங்க முடியவில்லை.</string>
+
+    <string name="section_locale_info">தற்போதைய மொழி விவரங்கள்</string>
+    <string name="label_language">மொழி</string>
+    <string name="label_locale_tag">லோக்கேல் குறியீடு</string>
+    <string name="label_formatted_date">தேதி வடிவம்</string>
+    <string name="label_formatted_time">நேர வடிவம்</string>
+    <string name="label_formatted_number">எண் வடிவம்</string>
+    <string name="label_formatted_currency">நாணய வடிவம்</string>
+
+    <string name="section_phrases">அன்றாடச் சொற்றொடர்கள்</string>
+    <string name="btn_refresh_phrases">புதுப்பி</string>
+    <string name="phrases_hint">உச்சரிப்பைக் கேட்க ஒலிபெருக்கி ஐகானையோ, நகலெடுக்க நகல் ஐகானையோ தட்டவும்.</string>
+    <string-array name="everyday_phrases">
+        <item>காலை வணக்கம்</item>
+        <item>நன்றி</item>
+        <item>நீங்கள் எப்படி இருக்கிறீர்கள்?</item>
+        <item>தயவுசெய்து</item>
+        <item>மன்னிக்கவும்</item>
+        <item>உங்களைச் சந்தித்ததில் மகிழ்ச்சி</item>
+        <item>நான் நலமாக இருக்கிறேன்</item>
+        <item>உங்கள் நாள் இனிதாக அமையட்டும்</item>
+        <item>சற்று கவனிக்கவும்</item>
+        <item>பரவாயில்லை</item>
+        <item>எனக்கு உதவ முடியுமா?</item>
+        <item>இந்த இடம் எங்கே உள்ளது?</item>
+        <item>இதன் விலை என்ன?</item>
+        <item>எனக்குப் புரியவில்லை</item>
+        <item>தயவுசெய்து மெதுவாகப் பேசுங்கள்</item>
+        <item>உங்கள் பெயர் என்ன?</item>
+        <item>நாளை சந்திப்போம்</item>
+        <item>கவனமாக இருங்கள்</item>
+        <item>மிக நன்று!</item>
+        <item>சாப்பிட்டீர்களா?</item>
+    </string-array>
+    <string name="cd_speak_phrase">%1$s ஒலிக்கச் செய்</string>
+    <string name="cd_copy_phrase">%1$s நகலெடு</string>
+    <string name="msg_phrase_copied">நகலெடுக்கப்பட்டது: %1$s</string>
+
+    <string name="section_daily_quote">இன்றைய சிந்தனை</string>
+    <string name="btn_next_quote">அடுத்தது</string>
+    <string-array name="daily_quotes">
+        <item>ஒவ்வொரு மொழியும் வாழ்க்கையைப் பார்க்கும் புதிய பார்வையைத் தருகிறது.</item>
+        <item>தினமும் எடுக்கும் சிறிய முயற்சிகள் பெரிய வெற்றிகளுக்கு வழிவகுக்கும்.</item>
+        <item>கற்றல் மனதை ஒருபோதும் சோர்வடையச் செய்யாது.</item>
+    </string-array>
+
+    <string name="section_app_language">மொழி தேர்வு</string>
+    <string name="language_picker_note">இயல்பாக, இந்தச் செயலி உங்கள் சாதன மொழியைப் பின்பற்றுகிறது. செயலியின் மொழியை மாற்றிப் பார்க்க கீழே ஒன்றைத் தேர்ந்தெடுக்கவும்:</string>
+    <string name="lang_system_default">சாதன இயல்புநிலை</string>
+    <string name="btn_open_device_settings">மொழி அமைப்புகளைத் திற</string>
+    <string name="msg_settings_unavailable">இந்தச் சாதனத்தில் மொழி அமைப்புகளைத் திறக்க முடியவில்லை.</string>
+</resources>

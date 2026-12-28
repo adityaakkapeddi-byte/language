@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default (English) locale accent palette (dark theme) -->
+    <color name="locale_accent">#FFACC4FF</color>
+    <color name="locale_on_accent">#FF0D2C6E</color>
+    <color name="locale_accent_surface">#FF1F3360</color>
+    <color name="locale_on_accent_surface">#FFDCE6FF</color>
+</resources>

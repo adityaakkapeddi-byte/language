@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Telugu locale accent palette -->
+    <color name="locale_accent">#FF00685B</color>
+    <color name="locale_on_accent">#FFFFFFFF</color>
+    <color name="locale_accent_surface">#FFD6F3EE</color>
+    <color name="locale_on_accent_surface">#FF003831</color>
+</resources>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Multi-Language App</string>
+    <string name="language_script_symbol">EN</string>
+    <string name="language_display_name">English</string>
+
+    <string name="greeting_morning">Good Morning!</string>
+    <string name="greeting_afternoon">Good Afternoon!</string>
+    <string name="greeting_evening">Good Evening!</string>
+    <string name="greeting_night">Good Night!</string>
+    <string name="greeting_subtitle">This app automatically adapts its text, greetings, dates, numbers, currency, and colors based on your device\'s language.</string>
+
+    <string name="cd_switch_to_light">Switch to light theme</string>
+    <string name="cd_switch_to_dark">Switch to dark theme</string>
+
+    <string name="section_dynamic_greeting">Formatted Greeting</string>
+    <string name="input_name_hint">Enter your name</string>
+    <string name="input_name_helper">Type in English — switching language converts automatically</string>
+    <string name="default_user_name">Friend</string>
+    <string name="formatted_greeting">Hello, %1$s! Welcome to the app.</string>
+    <string name="btn_listen">Listen</string>
+    <string name="btn_share">Share</string>
+    <string name="share_chooser_title">Share greeting</string>
+    <string name="msg_tts_unavailable">Voice playback is not available for this language on this device.</string>
+    <string name="msg_tts_error">Unable to start voice playback.</string>
+
+    <string name="section_locale_info">Active Locale Details</string>
+    <string name="label_language">Language</string>
+    <string name="label_locale_tag">Locale tag</string>
+    <string name="label_formatted_date">Formatted date</string>
+    <string name="label_formatted_time">Formatted time</string>
+    <string name="label_formatted_number">Formatted number</string>
+    <string name="label_formatted_currency">Formatted currency</string>
+
+    <string name="section_phrases">Everyday Phrases</string>
+    <string name="btn_refresh_phrases">Refresh</string>
+    <string name="phrases_hint">Tap the speaker icon to hear pronunciation or copy icon to copy.</string>
+    <string-array name="everyday_phrases">
+        <item>Good morning</item>
+        <item>Thank you</item>
+        <item>How are you?</item>
+        <item>Please</item>
+        <item>Sorry</item>
+        <item>Nice to meet you</item>
+        <item>I am fine</item>
+        <item>Have a great day</item>
+        <item>Excuse me</item>
+        <item>You are welcome</item>
+        <item>Can you help me?</item>
+        <item>Where is this place?</item>
+        <item>How much is this?</item>
+        <item>I don\'t understand</item>
+        <item>Please speak slowly</item>
+        <item>What is your name?</item>
+        <item>See you tomorrow</item>
+        <item>Take care</item>
+        <item>Good job!</item>
+        <item>Have you eaten?</item>
+    </string-array>
+    <string name="cd_speak_phrase">Speak %1$s</string>
+    <string name="cd_copy_phrase">Copy %1$s</string>
+    <string name="msg_phrase_copied">Copied: %1$s</string>
+
+    <string name="section_daily_quote">Thought of the Day</string>
+    <string name="btn_next_quote">Next</string>
+    <string-array name="daily_quotes">
+        <item>A different language is a different vision of life.</item>
+        <item>Small steps every day lead to big achievements.</item>
+        <item>Learning never exhausts the mind.</item>
+    </string-array>
+
+    <string name="section_app_language">Language Selection</string>
+    <string name="language_picker_note">By default, the app follows your device locale. Select a language below to preview per-app language preferences:</string>
+    <string name="lang_system_default">Device Default</string>
+    <string name="btn_open_device_settings">Open Language Settings</string>
+    <string name="msg_settings_unavailable">Unable to open language settings on this device.</string>
+
+    <!-- Endonyms stay in their native script so users can always recognize their language -->
+    <string name="lang_name_en" translatable="false">English</string>
+    <string name="lang_name_te" translatable="false">తెలుగు</string>
+    <string name="lang_name_hi" translatable="false">हिन्दी</string>
+    <string name="lang_name_ta" translatable="false">தமிழ்</string>
+    <string name="lang_name_kn" translatable="false">ಕನ್ನಡ</string>
+</resources>

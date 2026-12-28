@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tamil locale accent palette -->
+    <color name="locale_accent">#FF882C62</color>
+    <color name="locale_on_accent">#FFFFFFFF</color>
+    <color name="locale_accent_surface">#FFFCE3F0</color>
+    <color name="locale_on_accent_surface">#FF420E2E</color>
+</resources>

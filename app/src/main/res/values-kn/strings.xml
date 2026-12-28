@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಬಹುಭಾಷಾ ಆ್ಯಪ್</string>
+    <string name="language_script_symbol">ಕ</string>
+    <string name="language_display_name">ಕನ್ನಡ</string>
+
+    <string name="greeting_morning">ಶುಭೋದಯ!</string>
+    <string name="greeting_afternoon">ಶುಭ ಮಧ್ಯಾಹ್ನ!</string>
+    <string name="greeting_evening">ಶುಭ ಸಂಜೆ!</string>
+    <string name="greeting_night">ಶುಭ ರಾತ್ರಿ!</string>
+    <string name="greeting_subtitle">ನಿಮ್ಮ ಸಾಧನದ ಭಾಷೆಗೆ ಅನುಗುಣವಾಗಿ ಈ ಆ್ಯಪ್ ಪಠ್ಯ, ಶುಭಾಶಯಗಳು, ದಿನಾಂಕ, ಸಂಖ್ಯೆಗಳು, ಕರೆನ್ಸಿ ಮತ್ತು ಬಣ್ಣಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಬದಲಾಯಿಸುತ್ತದೆ.</string>
+
+    <string name="cd_switch_to_light">ಲೈಟ್ ಥೀಮ್‌ಗೆ ಬದಲಾಯಿಸಿ</string>
+    <string name="cd_switch_to_dark">ಡಾರ್ಕ್ ಥೀಮ್‌ಗೆ ಬದಲಾಯಿಸಿ</string>
+
+    <string name="section_dynamic_greeting">ವೈಯಕ್ತಿಕ ಶುಭಾಶಯ</string>
+    <string name="input_name_hint">ನಿಮ್ಮ ಹೆಸರನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="input_name_helper">ಇಂಗ್ಲಿಷ್ ಅಥವಾ ಕನ್ನಡದಲ್ಲಿ ಟೈಪ್ ಮಾಡಿದರೆ ಕನ್ನಡಕ್ಕೆ ಬದಲಾಗುತ್ತದೆ</string>
+    <string name="default_user_name">ಸ್ನೇಹಿತರೆ</string>
+    <string name="formatted_greeting">ನಮಸ್ಕಾರ, %1$s! ಆ್ಯಪ್‌ಗೆ ಸ್ವಾಗತ.</string>
+    <string name="btn_listen">ಕೇಳಿ</string>
+    <string name="btn_share">ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="share_chooser_title">ಶುಭಾಶಯ ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="msg_tts_unavailable">ಈ ಸಾಧನದಲ್ಲಿ ಈ ಭಾಷೆಗೆ ಧ್ವನಿ ಪ್ಲೇಬ್ಯಾಕ್ ಲಭ್ಯವಿಲ್ಲ.</string>
+    <string name="msg_tts_error">ಧ್ವನಿ ಪ್ಲೇಬ್ಯಾಕ್ ಪ್ರಾರಂಭಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</string>
+
+    <string name="section_locale_info">ಸಕ್ರಿಯ ಭಾಷೆಯ ವಿವರಗಳು</string>
+    <string name="label_language">ಭಾಷೆ</string>
+    <string name="label_locale_tag">ಲೊಕೇಲ್ ಟ್ಯಾಗ್</string>
+    <string name="label_formatted_date">ದಿನಾಂಕ ಸ್ವರೂಪ</string>
+    <string name="label_formatted_time">ಸಮಯ ಸ್ವರೂಪ</string>
+    <string name="label_formatted_number">ಸಂಖ್ಯೆ ಸ್ವರೂಪ</string>
+    <string name="label_formatted_currency">ಕರೆನ್ಸಿ ಸ್ವರೂಪ</string>
+
+    <string name="section_phrases">ದೈನಂದಿನ ವಾಕ್ಯಗಳು</string>
+    <string name="btn_refresh_phrases">ರಿಫ್ರೆಶ್</string>
+    <string name="phrases_hint">ಉಚ್ಚಾರಣೆ ಕೇಳಲು ಸ್ಪೀಕರ್ ಐಕಾನ್ ಅಥವಾ ನಕಲಿಸಲು ಕಾಪಿ ಐಕಾನ್ ಒತ್ತಿರಿ.</string>
+    <string-array name="everyday_phrases">
+        <item>ಶುಭೋದಯ</item>
+        <item>ಧನ್ಯವಾದಗಳು</item>
+        <item>ನೀವು ಹೇಗಿದ್ದೀರಿ?</item>
+        <item>ದಯವಿಟ್ಟು</item>
+        <item>ಕ್ಷಮಿಸಿ</item>
+        <item>ನಿಮ್ಮನ್ನು ಭೇಟಿಯಾಗಿ ಸಂತೋಷವಾಯಿತು</item>
+        <item>ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ</item>
+        <item>ನಿಮ್ಮ ದಿನ ಶುಭವಾಗಿರಲಿ</item>
+        <item>ದಯವಿಟ್ಟು ಕೇಳಿ</item>
+        <item>ಪರವಾಗಿಲ್ಲ</item>
+        <item>ನನಗೆ ಸಹಾಯ ಮಾಡುತ್ತೀರಾ?</item>
+        <item>ಈ ಸ್ಥಳ ಎಲ್ಲಿದೆ?</item>
+        <item>ಇದರ ಬೆಲೆ ಎಷ್ಟು?</item>
+        <item>ನನಗೆ ಅರ್ಥವಾಗಲಿಲ್ಲ</item>
+        <item>ದಯವಿಟ್ಟು ನಿಧಾನವಾಗಿ ಹೇಳಿ</item>
+        <item>ನಿಮ್ಮ ಹೆಸರೇನು?</item>
+        <item>ನಾಳೆ ಸಿಗೋಣ</item>
+        <item>ಜಾಗರೂಕರಾಗಿರಿ</item>
+        <item>ತುಂಬಾ ಚೆನ್ನಾಗಿ ಮಾಡಿದ್ದೀರಿ!</item>
+        <item>ಊಟ ಆಯ್ತಾ?</item>
+    </string-array>
+    <string name="cd_speak_phrase">%1$s ಆಲಿಸಿ</string>
+    <string name="cd_copy_phrase">%1$s ನಕಲಿಸಿ</string>
+    <string name="msg_phrase_copied">ನಕಲಿಸಲಾಗಿದೆ: %1$s</string>
+
+    <string name="section_daily_quote">ಇಂದಿನ ನುಡಿ</string>
+    <string name="btn_next_quote">ಮುಂದೆ</string>
+    <string-array name="daily_quotes">
+        <item>ಪ್ರತಿ ಹೊಸ ಭಾಷೆಯು ಜೀವನವನ್ನು ನೋಡುವ ಹೊಸ ದೃಷ್ಟಿಕೋನವನ್ನು ನೀಡುತ್ತದೆ.</item>
+        <item>ಪ್ರತಿದಿನದ ಚಿಕ್ಕ ಹೆಜ್ಜೆಗಳು ದೊಡ್ಡ ಯಶಸ್ಸಿಗೆ ದಾರಿಯಾಗುತ್ತವೆ.</item>
+        <item>ಕಲಿಯುವುದರಿಂದ ಮನಸ್ಸು ಎಂದಿಗೂ ದಣಿಯುವುದಿಲ್ಲ.</item>
+    </string-array>
+
+    <string name="section_app_language">ಭಾಷೆ ಆಯ್ಕೆ</string>
+    <string name="language_picker_note">ಪೂರ್ವನಿಯೋಜಿತವಾಗಿ ಈ ಆ್ಯಪ್ ನಿಮ್ಮ ಸಾಧನದ ಭಾಷೆಯನ್ನು ಅನುಸರಿಸುತ್ತದೆ. ಆ್ಯಪ್ ಭಾಷೆಯನ್ನು ಬದಲಾಯಿಸಿ ನೋಡಲು ಕೆಳಗೆ ಒಂದನ್ನು ಆಯ್ಕೆಮಾಡಿ:</string>
+    <string name="lang_system_default">ಸಾಧನದ ಪೂರ್ವನಿಯೋಜಿತ</string>
+    <string name="btn_open_device_settings">ಭಾಷಾ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ</string>
+    <string name="msg_settings_unavailable">ಈ ಸಾಧನದಲ್ಲಿ ಭಾಷಾ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</string>
+</resources>

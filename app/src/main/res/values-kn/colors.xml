@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Kannada locale accent palette -->
+    <color name="locale_accent">#FF2C692F</color>
+    <color name="locale_on_accent">#FFFFFFFF</color>
+    <color name="locale_accent_surface">#FFDCF3DC</color>
+    <color name="locale_on_accent_surface">#FF0E3811</color>
+</resources>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">बहुभाषी ऐप</string>
+    <string name="language_script_symbol">हि</string>
+    <string name="language_display_name">हिन्दी</string>
+
+    <string name="greeting_morning">सुप्रभात!</string>
+    <string name="greeting_afternoon">नमस्कार!</string>
+    <string name="greeting_evening">शुभ संध्या!</string>
+    <string name="greeting_night">शुभ रात्रि!</string>
+    <string name="greeting_subtitle">यह ऐप आपके डिवाइस की भाषा के अनुसार टेक्स्ट, अभिवादन, दिनांक, संख्याएँ, मुद्रा और रंगों को अपने आप बदलता है।</string>
+
+    <string name="cd_switch_to_light">लाइट थीम पर जाएँ</string>
+    <string name="cd_switch_to_dark">डार्क थीम पर जाएँ</string>
+
+    <string name="section_dynamic_greeting">व्यक्तिगत अभिवादन</string>
+    <string name="input_name_hint">अपना नाम दर्ज करें</string>
+    <string name="input_name_helper">अंग्रेज़ी या हिन्दी में टाइप करें — अपने आप हिन्दी में बदल जाएगा</string>
+    <string name="default_user_name">मित्र</string>
+    <string name="formatted_greeting">नमस्ते, %1$s! ऐप में आपका स्वागत है।</string>
+    <string name="btn_listen">सुनें</string>
+    <string name="btn_share">शेयर करें</string>
+    <string name="share_chooser_title">अभिवादन शेयर करें</string>
+    <string name="msg_tts_unavailable">इस डिवाइस पर इस भाषा के लिए वॉइस प्लेबैक उपलब्ध नहीं है।</string>
+    <string name="msg_tts_error">वॉइस प्लेबैक शुरू नहीं हो सका।</string>
+
+    <string name="section_locale_info">सक्रिय भाषा विवरण</string>
+    <string name="label_language">भाषा</string>
+    <string name="label_locale_tag">लोकेल टैग</string>
+    <string name="label_formatted_date">दिनांक प्रारूप</string>
+    <string name="label_formatted_time">समय प्रारूप</string>
+    <string name="label_formatted_number">संख्या प्रारूप</string>
+    <string name="label_formatted_currency">मुद्रा प्रारूप</string>
+
+    <string name="section_phrases">दैनिक वाक्यांश</string>
+    <string name="btn_refresh_phrases">रिफ़्रेश</string>
+    <string name="phrases_hint">उच्चारण सुनने के लिए स्पीकर आइकन या कॉपी करने के लिए कॉपी आइकन दबाएँ।</string>
+    <string-array name="everyday_phrases">
+        <item>सुप्रभात</item>
+        <item>धन्यवाद</item>
+        <item>आप कैसे हैं?</item>
+        <item>कृपया</item>
+        <item>माफ़ कीजिए</item>
+        <item>आपसे मिलकर खुशी हुई</item>
+        <item>मैं ठीक हूँ</item>
+        <item>आपका दिन शुभ हो</item>
+        <item>ज़रा सुनिए</item>
+        <item>आपका स्वागत है</item>
+        <item>क्या आप मेरी मदद कर सकते हैं?</item>
+        <item>यह जगह कहाँ है?</item>
+        <item>इसकी कीमत कितनी है?</item>
+        <item>मुझे समझ नहीं आया</item>
+        <item>कृपया धीरे बोलिए</item>
+        <item>आपका नाम क्या है?</item>
+        <item>कल मिलते हैं</item>
+        <item>अपना ख्याल रखें</item>
+        <item>बहुत बढ़िया!</item>
+        <item>क्या आपने खाना खा लिया?</item>
+    </string-array>
+    <string name="cd_speak_phrase">%1$s सुनें</string>
+    <string name="cd_copy_phrase">%1$s कॉपी करें</string>
+    <string name="msg_phrase_copied">कॉपी किया गया: %1$s</string>
+
+    <string name="section_daily_quote">आज का विचार</string>
+    <string name="btn_next_quote">अगला</string>
+    <string-array name="daily_quotes">
+        <item>एक अलग भाषा जीवन को देखने का एक नया दृष्टिकोण देती है।</item>
+        <item>हर दिन के छोटे कदम बड़ी सफलता की ओर ले जाते हैं।</item>
+        <item>सीखने से मन कभी नहीं थकता।</item>
+    </string-array>
+
+    <string name="section_app_language">भाषा चयन</string>
+    <string name="language_picker_note">डिफ़ॉल्ट रूप से यह ऐप आपके डिवाइस की भाषा का उपयोग करता है। ऐप की भाषा बदलने के लिए नीचे कोई भाषा चुनें:</string>
+    <string name="lang_system_default">डिवाइस डिफ़ॉल्ट</string>
+    <string name="btn_open_device_settings">भाषा सेटिंग्स खोलें</string>
+    <string name="msg_settings_unavailable">इस डिवाइस पर भाषा सेटिंग्स नहीं खोली जा सकीं।</string>
+</resources>

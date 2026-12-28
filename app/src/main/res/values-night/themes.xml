@@ -1,0 +1,11 @@
+<resources>
+    <!-- Base application theme (dark). -->
+    <style name="Base.Theme.Language" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/locale_accent</item>
+        <item name="colorOnPrimary">@color/locale_on_accent</item>
+        <item name="colorPrimaryContainer">@color/locale_accent_surface</item>
+        <item name="colorOnPrimaryContainer">@color/locale_on_accent_surface</item>
+        <item name="colorSecondaryContainer">@color/locale_accent_surface</item>
+        <item name="colorOnSecondaryContainer">@color/locale_on_accent_surface</item>
+    </style>
+</resources>

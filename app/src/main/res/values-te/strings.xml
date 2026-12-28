@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">బహుళ భాషా యాప్</string>
+    <string name="language_script_symbol">తె</string>
+    <string name="language_display_name">తెలుగు</string>
+
+    <string name="greeting_morning">శుభోదయం!</string>
+    <string name="greeting_afternoon">శుభ మధ్యాహ్నం!</string>
+    <string name="greeting_evening">శుభ సాయంత్రం!</string>
+    <string name="greeting_night">శుభ రాత్రి!</string>
+    <string name="greeting_subtitle">మీ పరికరం భాషను ఆధారంగా చేసుకుని ఈ యాప్ పాఠ్యం, శుభాకాంక్షలు, తేదీ, సంఖ్యలు, కరెన్సీ మరియు రంగులను స్వయంచాలకంగా మారుస్తుంది.</string>
+
+    <string name="cd_switch_to_light">లైట్ థీమ్‌కు మార్చండి</string>
+    <string name="cd_switch_to_dark">డార్క్ థీమ్‌కు మార్చండి</string>
+
+    <string name="section_dynamic_greeting">వ్యక్తిగత శుభాకాంక్ష</string>
+    <string name="input_name_hint">మీ పేరు నమోదు చేయండి</string>
+    <string name="input_name_helper">ఇంగ్లీష్ లేదా తెలుగులో టైప్ చేస్తే తెలుగులోకి మారుతుంది</string>
+    <string name="default_user_name">మిత్రమా</string>
+    <string name="formatted_greeting">నమస్కారం, %1$s! యాప్‌కు స్వాగతం.</string>
+    <string name="btn_listen">వినండి</string>
+    <string name="btn_share">షేర్ చేయండి</string>
+    <string name="share_chooser_title">శుభాకాంక్షను షేర్ చేయండి</string>
+    <string name="msg_tts_unavailable">ఈ పరికరంలో ఈ భాషకు వాయిస్ ప్లేబ్యాక్ అందుబాటులో లేదు.</string>
+    <string name="msg_tts_error">వాయిస్ ప్లేబ్యాక్ ప్రారంభించడం సాధ్యం కాలేదు.</string>
+
+    <string name="section_locale_info">ప్రస్తుత భాష వివరాలు</string>
+    <string name="label_language">భాష</string>
+    <string name="label_locale_tag">లొకేల్ ట్యాగ్</string>
+    <string name="label_formatted_date">తేదీ ఫార్మాట్</string>
+    <string name="label_formatted_time">సమయం ఫార్మాట్</string>
+    <string name="label_formatted_number">సంఖ్య ఫార్మాట్</string>
+    <string name="label_formatted_currency">కరెన్సీ ఫార్మాట్</string>
+
+    <string name="section_phrases">రోజువారీ వాక్యాలు</string>
+    <string name="btn_refresh_phrases">రిఫ్రెష్</string>
+    <string name="phrases_hint">ఉచ్చారణ వినడానికి స్పీకర్ ఐకాన్ లేదా కాపీ చేయడానికి కాపీ ఐకాన్ నొక్కండి.</string>
+    <string-array name="everyday_phrases">
+        <item>శుభోదయం</item>
+        <item>ధన్యవాదాలు</item>
+        <item>మీరు ఎలా ఉన్నారు?</item>
+        <item>దయచేసి</item>
+        <item>క్షమించండి</item>
+        <item>మిమ్మల్ని కలవడం ఆనందంగా ఉంది</item>
+        <item>నేను బాగున్నాను</item>
+        <item>మీ రోజు శుభంగా ఉండాలి</item>
+        <item>దయచేసి వినండి</item>
+        <item>పర్వాలేదు</item>
+        <item>నాకు సహాయం చేయగలరా?</item>
+        <item>ఈ ప్రదేశం ఎక్కడ ఉంది?</item>
+        <item>దీని ధర ఎంత?</item>
+        <item>నాకు అర్థం కాలేదు</item>
+        <item>దయచేసి నెమ్మదిగా చెప్పండి</item>
+        <item>మీ పేరు ఏమిటి?</item>
+        <item>రేపు కలుద్దాం</item>
+        <item>జాగ్రత్తగా ఉండండి</item>
+        <item>చాలా బాగా చేశారు!</item>
+        <item>భోజనం చేశారా?</item>
+    </string-array>
+    <string name="cd_speak_phrase">%1$s ను వినండి</string>
+    <string name="cd_copy_phrase">%1$s ను కాపీ చేయండి</string>
+    <string name="msg_phrase_copied">కాపీ చేయబడింది: %1$s</string>
+
+    <string name="section_daily_quote">నేటి మంచి మాట</string>
+    <string name="btn_next_quote">తదుపరి</string>
+    <string-array name="daily_quotes">
+        <item>ప్రతి కొత్త భాష జీవితాన్ని చూడటానికి ఒక కొత్త దృక్పథాన్ని ఇస్తుంది.</item>
+        <item>రోజూ వేసే చిన్న అడుగులు పెద్ద విజయాలకు దారితీస్తాయి.</item>
+        <item>నేర్చుకోవడం వల్ల మనసుకు ఎప్పుడూ అలసట రాదు.</item>
+    </string-array>
+
+    <string name="section_app_language">భాష ఎంపిక</string>
+    <string name="language_picker_note">సాధారణంగా ఈ యాప్ మీ పరికరం భాషను అనుసరిస్తుంది. యాప్ భాషను మార్చి చూడటానికి క్రింద ఉన్న భాషలలో ఒకదానిని ఎంచుకోండి:</string>
+    <string name="lang_system_default">పరికర భాష</string>
+    <string name="btn_open_device_settings">భాషా సెట్టింగ్‌లను తెరవండి</string>
+    <string name="msg_settings_unavailable">ఈ పరికరంలో భాషా సెట్టింగ్‌లను తెరవడం సాధ్యం కాలేదు.</string>
+</resources>

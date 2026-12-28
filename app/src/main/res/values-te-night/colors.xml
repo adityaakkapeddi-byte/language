@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Telugu locale accent palette (dark theme) -->
+    <color name="locale_accent">#FF79D8C7</color>
+    <color name="locale_on_accent">#FF003730</color>
+    <color name="locale_accent_surface">#FF0B423A</color>
+    <color name="locale_on_accent_surface">#FFC2F2E8</color>
+</resources>

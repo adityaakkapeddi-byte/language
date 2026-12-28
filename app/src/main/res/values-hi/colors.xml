@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Hindi locale accent palette -->
+    <color name="locale_accent">#FFA04800</color>
+    <color name="locale_on_accent">#FFFFFFFF</color>
+    <color name="locale_accent_surface">#FFFFE8D6</color>
+    <color name="locale_on_accent_surface">#FF4A1F00</color>
+</resources>
